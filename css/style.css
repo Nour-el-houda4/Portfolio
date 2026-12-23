@@ -50,14 +50,14 @@ section{
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background: url("../images/imag5.jfif") no-repeat;
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../images/imag5.jfif") no-repeat;
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
 }
 
 .main h2{
-    color: rgba(8, 7, 7, 0.87);
+    color: #e5e7eb;
     font-size: 1.4em;
     font-weight:500;
 }
@@ -65,13 +65,13 @@ section{
 .main h2 span{
     display:inline-block;
     margin-top:10px;
-    color:rgb(34, 9, 134);
+    color: #a287f4;
     font-size:2em;
     font-weight:600;
 }
 
 .main h3{
-    color:rgba(11, 1, 1, 0.721);
+    color:#e5e7eb;
     font-size:2em;
     font-weight:600;
     letter-spacing:1px;
@@ -79,7 +79,7 @@ section{
     margin-bottom:30px;
 }
 
-.main btn{
+.main-btn{
     background-color:rgb(74, 36, 225);
     color:white;
     text-decoration: none;
@@ -90,4 +90,26 @@ section{
     letter-spacing:1px;
     border-radius:15px;
     margin-bottom:40px;
+}
+
+.main-btn {
+    transition: 0.3s ease;
+}
+
+.main-btn:hover{
+    background-color:rgb(55, 95, 214);
+    font-weight:700;
+    scroll-behavior: smooth;
+}
+
+.social-icons a{
+    color:rgb(27, 5, 114);
+    font-size:1.5em;
+    margin-right:15px;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover{
+    color: #a286f8;
+    transform: scale(1.2);
 }
