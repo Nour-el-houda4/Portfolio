@@ -119,55 +119,141 @@
 
     <!-- Projects Section -->
     <section class="projects" id="projects">
-        <h2>My Projects</h2>
-        <div class="project-filters">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="ai">
-                 Artificial Intelligence
-            </button>
-            <button class="filter-btn" data-filter="software">
-                 Software Engineering
-            </button>
-            <button class="filter-btn" data-filter="web">
-                  Web Development
-            </button>
-            <button class="filter-btn" data-filter="cybersecurity">
-                  Cybersecurity
-            </button>
-            <button class="filter-btn" data-filter="entrepreneurship">
-                  Entrepreneurship
-            </button>
-        </div>
-        <p class="projects-count" id="projects-count">01 Project</p>
+            <h2>My Projects</h2>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">
+                     Artificial Intelligence
+                </button>
+                <button class="filter-btn" data-filter="software">
+                     Software Engineering
+                </button>
+                <button class="filter-btn" data-filter="web">
+                      Web Development
+                </button>
+                <button class="filter-btn" data-filter="cybersecurity">
+                     Cybersecurity
+                </button>
+                <button class="filter-btn" data-filter="entrepreneurship">
+                     Entrepreneurship
+                </button>
+            </div>
 
-        <div class=" projects-container">
-              <!-- Project 1 -->
-            <div class="project-card">
-                <div class="project-card" data-category="web"></div>
-                <div class="project-image">
-                <img src="images/Clean.jfif" alt="Personal Portfolio">
+        <p class="projects-count" id="projects-count">03 Projects</p>
+        <div class="projects-container">
+
+            <!-- Project 1 -->
+            <div class="project-card" data-category="web">
+
+                 <div class="project-image">
+                     <img src="images/Clean.jfif" alt="Personal Portfolio">
                 </div>
 
-              <div class="project-content">
-                 <h3>Personal Portfolio</h3>
-                 <span class="project-type">Web Development</span>
-                 <p>
-                    A personal website designed to showcase my
-                    skills, projects, interests and professional journey.
-                 </p>
+                <div class="project-content">
+                    <h3>Personal Portfolio</h3>
+                    <span class="project-category">Web Development</span>
+                    <p>
+                        A personal website designed to showcase my
+                         skills, projects, interests and professional journey.
+                    </p>
 
-                 <div class="project-buttons">
-                     <a href="#" class="github-btn"><i class="fa-brands fa-github"></i> GitHub</a>
-                     <a href="#" class="details-btn">More Details</a>
-                 </div>
-              </div>
+                    <div class="project-buttons">
+                         <a href="#" class="github-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+                         <a href="#" class="details-btn">More Details</a>
+                    </div>
+                </div>
+
             </div>
+
+             <!-- Project 2 -->
+            <div class="project-card" data-category="ai">
+                <div class="project-image">
+                   <img src="images/image4.jfif" alt="AI Portfolio">
+                </div>
+
+                <div class="project-content">
+                     <h3>AI Portfolio</h3>
+                     <span class="project-category">Artificial Intelligence</span>
+                    <p>
+                         A personal website designed to showcase my
+                        skills, projects, interests and professional journey.
+                    </p>
+
+                    <div class="project-buttons">
+                        <a href="#" class="github-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="details-btn">More Details</a>
+                    </div>
+                </div>
+
+             </div>
+
+            <!-- Project 3 -->
+            <div class="project-card" data-category="entrepreneurship">
+
+                <div class="project-image">
+                     <img src="images/Roman.jpg" alt="Entrepreneurship Project">
+                </div>
+
+                <div class="project-content">
+                     <h3>Startup Business Planning</h3>
+                    <span class="project-category">Entrepreneurship</span>
+                   <p>
+                        Exploring startup opportunities, validating business
+                        ideas, researching market needs, and planning
+                        innovative technology-driven solutions.
+                    </p>
+
+                    <div class="project-buttons">
+                         <a href="#" class="github-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+                         <a href="#" class="details-btn">More Details</a>
+                    </div>
+                </div>
+
+            </div>
+    
         </div>
     </section>
 
     <!-- Certificates Section -->
     <section class="certificates" id="certificates">
            <h2>My Certificates</h2>
+           <p class="certificates-intro">
+                A collection of certifications and learning achievements
+                that reflect my continuous learning journey.
+            </p>
+
+        <div class="certificates-container">
+
+            <!-- Certificate 1 -->
+            <div class="certificate-card">
+
+                <div class="certificate-image">
+                    <img src="images/Portrait.png"
+                         alt="Certificate Name">
+                </div>
+
+                <div class="certificate-content">
+
+                    <span class="certificate-category">
+                         Programming
+                    </span>
+
+                    <h3>Certificate Name</h3>
+
+                    <p class="certificate-organization">
+                         Issued by: Organization Name
+                    </p>
+
+                    <p class="certificate-date">
+                         Issue Date: December 2026
+                    </p>
+
+                    <a href="images/certificate1.jpg" target="_blank" class="view-certificate"> View Certificate</a>
+
+                </div>
+            </div>
+
+        </div>
     </section>
 
    <!-- Experience Section -->
@@ -176,27 +262,110 @@
     </section>
 
     <!-- Contact Section -->
-    <section class="contact" id="contact">
-           <h2>Contact Me</h2>
-           <p>Let's build something meaningful together.</p>
+<section class="contact" id="contact">
 
-        <div class="contact-links">
-                <a href="#"><i class="fa-solid fa-square-envelope"></i><span>Email Me</span></a> 
-                <a href="#" target="_blank"><i class="fa-brands fa-square-linkedin"></i><span>LinkedIn</span></a>
-                <a href="#"><i class="fa-brands fa-github"></i><span>GitHub</span></a>
-                <a href="#"><i class="fa-brands fa-x-twitter"></i><span>Twitter</span></a>
-                <a href="cv.pdf" download class="btn"><i class="fa-solid fa-download"></i> Download CV</a>
+        <h2>Get In Touch</h2>
 
-                <!-- Right column -->
-            <form class="contact-form" action="#" method="post">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" required>
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="6" required></textarea>
-                <button type="submit" class="btn">Send message</button>
+        <p class="contact-intro">
+             Have a project in mind, a question, or an opportunity?
+             Feel free to reach out. I'd be happy to connect with you.
+        </p>
+
+    <div class="contact-container">
+             <!-- Contact Information -->
+            <div class="contact-info">
+                <h3>Let's Connect</h3>
+
+                <p>
+                    I'm always open to discussing new projects,
+                    creative ideas and opportunities.
+                 </p>
+
+                <div class="contact-item">
+                     <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:your-email@example.com">your-email@example.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                     <i class="fa-brands fa-linkedin"></i>
+                    <div>
+                       <h4>LinkedIn</h4>
+                       <a href="#">My LinkedIn Profile</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                     <i class="fa-brands fa-github"></i>
+                    <div>
+                        <h4>GitHub</h4>
+                        <a href="https://github.com/Nour-el-houda4"> My GitHub Profile</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                     <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                       <h4>Location</h4>
+                       <span>Algeria</span>
+                    </div>
+                </div>
+
+                <a href="files/My-CV.pdf" class="download-cv" download>
+                <i class="fa-solid fa-download"></i>
+                    Download My CV
+                </a>
+
+            </div>
+
+            <!-- Contact Form -->
+        <div class="contact-form-container">
+
+            <h3>Send Me a Message</h3>
+
+            <form class="contact-form">
+
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                        placeholder="Your name">
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           placeholder="Your email">
+                </div>
+
+                <div class="input-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject"
+                           placeholder="Message subject">
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5"
+                              placeholder="Write your message..."></textarea>
+                </div>
+
+                <button type="submit" class="send-btn">
+                    Send Message
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
             </form>
+
         </div>
-    </section>
+
+    </div>
+
+</section>
+
+
+    
 
 
 </body>
