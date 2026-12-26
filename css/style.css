@@ -10,7 +10,7 @@
 }
 
 header{
-    background-color:rgb(235, 242, 247);
+    background-color:rgb(144, 177, 201);
     width: 100%;
     position:fixed;
     z-index:999;
@@ -51,74 +51,203 @@ section h2 {
     color: #a286f8;
     margin-bottom: 30px;
 }
+
 .main {
     width: 100%;
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../images/imag5.jfif") no-repeat;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 100px 10%;
+    background: linear-gradient(
+        135deg,
+        #7979ee,
+        #25203d,
+        #171727
+    );
+}
+/*main section*/
+.main {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    padding: 120px 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(16, 16, 28, 0.98) 0%,
+            rgba(16, 16, 28, 0.85) 40%,
+            rgba(16, 16, 28, 0.25) 100%
+        ),
+        url("../images/imag77.jpg") no-repeat center;
+
     background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
+    background-position: center top;
 }
 
-.main h2{
-    color: #e5e7eb;
-    font-size: 1.4em;
-    font-weight:500;
+.main-content {
+    max-width: 600px;
+    position: relative;
+    z-index: 1;
 }
 
-.main h2 span{
-    display:inline-block;
-    margin-top:10px;
-    color: #a287f4;
-    font-size:2em;
-    font-weight:600;
+.main-content h1 {
+    color: #f1efff;
+    font-size: 3.2em;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 15px;
 }
 
-.main h3{
-    color:#e5e7eb;
-    font-size:2em;
-    font-weight:600;
-    letter-spacing:1px;
-    margin-top:10px;
-    margin-bottom:30px;
+.main-content h1 span {
+    display: block;
+    color: #a286f8;
 }
 
-.main-btn{
-    background-color:rgb(74, 36, 225);
-    color:white;
-    text-decoration: none;
-    font-size:1.1em;
-    font-weight:600;
-    display:inline-block;
-    padding: 0.9375em 2.1875em;
-    letter-spacing:1px;
-    border-radius:15px;
-    margin-bottom:40px;
+.main-content h2 {
+    color: #c4b5fd;
+    font-size: 1.5em;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.main-content p {
+    color: #c5c5d3;
+    font-size: 1.05em;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 120px 10%;
+    gap: 50px;
+
+    background: linear-gradient(
+        120deg,
+        #10101c,
+        #19152b,
+        #10101c
+    );
+
+    overflow: hidden;
+}
+
+.main-content {
+    flex: 1;
+    max-width: 600px;
+    z-index: 2;
+}
+
+.main-image {
+    flex: 1;
+    height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center top;
+
+    border-radius: 20px;
+
+    -webkit-mask-image: linear-gradient(
+        to left,
+        black 65%,
+        transparent 100%
+    );
+
+    mask-image: linear-gradient(
+        to left,
+        black 65%,
+        transparent 100%
+    );
+}
+
+.image-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+    display: block;
+}
+
+.main-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
 }
 
 .main-btn {
-    transition: 0.7s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 14px 30px;
+
+    background: #512bdc;
+    color: white;
+
+    border: 1px solid #512bdc;
+    border-radius: 10px;
+
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: 600;
+
+    transition: 0.3s ease;
 }
 
-.main-btn:hover{
-    background-color:rgb(55, 95, 214);
-    font-weight:700;
-    transform: scale(1.05);
+.main-btn:hover {
+    background: #7654e8;
+    transform: translateY(-4px);
 }
 
-.social-icons a{
-    color:rgb(81, 43, 219);
-    font-size:1.5em;
-    margin-right:15px;
-    transition: 0.5s ease;
-}
+@media (max-width: 900px) {
 
-.social-icons a:hover{
-    color: #a286f8;
-    transform: scale(1.2);
-    display: inline-block;
+    .main {
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+        padding: 120px 30px 60px;
+    }
+
+    .main-image {
+        width: 250px;
+        height: 250px;
+    }
+
+    .main-content {
+        max-width: 100%;
+    }
+
+    .main h2 span {
+        font-size: 1.6em;
+    }
+
+    .main h3 {
+        font-size: 1.1em;
+    }
 }
 
 /*.contact {
